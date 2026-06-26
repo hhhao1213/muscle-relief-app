@@ -7,11 +7,7 @@ const ALL_CONTENT = parseContent(contentRaw)
 
 export default function ContentPanel({ muscleId, muscleTitle }) {
   if (!muscleId) {
-    return (
-      <div className="content-panel content-panel--empty">
-        <p>選擇肌肉後，這裡會顯示對應的伸展與按摩方式</p>
-      </div>
-    )
+    return <div className="content-panel content-panel--empty" />
   }
 
   const items = ALL_CONTENT[muscleId] ?? []
