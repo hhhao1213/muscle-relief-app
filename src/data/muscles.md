@@ -2,8 +2,14 @@
 region: neck
 svg-zones: neck
 
-## 頸部肌群
-id: neck-muscles
+## 胸鎖乳突肌
+id: sternocleidomastoid
+
+## 頭夾肌
+id: splenius-capitis
+
+## 提肩胛肌
+id: levator-scapulae
 
 # 肩膀
 region: shoulder
@@ -12,18 +18,12 @@ svg-zones: shoulder-left, shoulder-right
 ## 三角肌
 id: deltoid
 
-## 旋轉肌群
-id: rotator-cuff
-
 # 胸部
 region: chest
 svg-zones: chest
 
 ## 胸大肌
 id: pectoralis-major
-
-## 前鋸肌
-id: serratus-anterior
 
 # 手臂
 region: arm
@@ -32,11 +32,17 @@ svg-zones: arm-left, arm-right
 ## 二頭肌
 id: biceps
 
+## 肱肌
+id: brachialis
+
 ## 三頭肌
 id: triceps
 
-## 手腕
-id: wrist
+## 旋前圓肌
+id: pronator-teres
+
+## 旋後肌
+id: supinator
 
 # 核心／腹部
 region: core
@@ -45,8 +51,14 @@ svg-zones: core
 ## 腹直肌
 id: rectus-abdominis
 
-## 腹斜肌
-id: obliques
+## 腹外斜肌
+id: external-oblique
+
+## 腹內斜肌
+id: internal-oblique
+
+## 髂腰肌
+id: psoas-iliac
 
 # 上背
 region: upper-back
@@ -57,6 +69,9 @@ id: trapezius
 
 ## 菱形肌
 id: rhomboids
+
+## 背闊肌
+id: latissimus-dorsi
 
 # 下背
 region: lower-back
@@ -72,8 +87,8 @@ svg-zones: glute
 ## 臀大肌
 id: gluteus-maximus
 
-## 梨狀肌
-id: piriformis
+## 臀小肌
+id: gluteus-minimus
 
 # 腿部
 region: legs
@@ -82,8 +97,29 @@ svg-zones: thigh-left, thigh-right, hamstring-left, hamstring-right, calf-left, 
 ## 股四頭肌
 id: quadriceps
 
-## 腿後腱
-id: hamstrings
+## 縫匠肌
+id: sartorius
 
-## 小腿
-id: calves
+## 內收肌群
+id: adductors
+
+## 股二頭肌
+id: biceps-femoris
+
+## 半膜肌
+id: semimembranosus
+
+## 半腱肌
+id: semitendinosus
+
+## 腓腸肌
+id: gastrocnemius
+
+## 比目魚肌
+id: soleus
+
+## 脛骨前肌
+id: tibialis-anterior
+
+## 腓骨長肌
+id: peroneus-longus
