@@ -22,7 +22,7 @@ export default function BodyMap({ view, onViewChange, onRegionClick }) {
         ))}
       </div>
 
-      <div className="body-map__image-container">
+      <div className="body-map__image-container" style={{ position: 'relative' }}>
         <img
           src={imgSrc}
           alt={`人體${VIEW_LABELS[view]}肌肉圖`}

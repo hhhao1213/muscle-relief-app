@@ -4,7 +4,7 @@ export default function HotspotOverlay({ view, onRegionClick }) {
   const zones = hotspots[view] ?? []
 
   return (
-    <div className="hotspot-overlay-root">
+    <div className="hotspot-overlay-root" style={{ position: 'absolute', inset: 0 }}>
       {zones.map((spot) => (
         <div
           key={spot.id}
