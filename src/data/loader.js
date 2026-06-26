@@ -1,6 +1,6 @@
 export function parseMuscles(raw) {
   const regions = []
-  const blocks = raw.split(/\n(?=#[^#])/)
+  const blocks = raw.replace(/\r\n/g, '\n').split(/\n(?=#[^#])/)
 
   for (const block of blocks) {
     const trimmed = block.trim()
@@ -39,7 +39,7 @@ export function parseMuscles(raw) {
 
 export function parseContent(raw) {
   const content = {}
-  const blocks = raw.split(/\n(?=#[^#])/)
+  const blocks = raw.replace(/\r\n/g, '\n').split(/\n(?=#[^#])/)
 
   for (const block of blocks) {
     const trimmed = block.trim()
