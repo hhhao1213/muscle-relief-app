@@ -21,32 +21,49 @@ export default function App() {
   const [selectedRegion, setSelectedRegion] = useState(null)
   const [selectedMuscle, setSelectedMuscle] = useState(null)
 
+  function handleRegionClick(regionId) {
+    setSelectedRegion(regionId)
+    setSelectedMuscle(null)
+  }
+
   function handleQuickAccessSelect(muscleId) {
     setSelectedMuscle(muscleId)
     setSelectedRegion(null)
   }
 
   return (
-    <div>
-      <h1>Muscle Relief App</h1>
-      <BodyMap
-        view={view}
-        onViewChange={setView}
-        onRegionClick={(regionId) => {
-          setSelectedRegion(regionId)
-          setSelectedMuscle(null)
-        }}
-      />
-      <QuickAccess onMuscleSelect={handleQuickAccessSelect} />
-      <MuscleSelector
-        regionId={selectedRegion}
-        selectedMuscleId={selectedMuscle}
-        onMuscleSelect={setSelectedMuscle}
-      />
-      <ContentPanel
-        muscleId={selectedMuscle}
-        muscleTitle={selectedMuscle ? getMuscleTitle(selectedMuscle) : null}
-      />
+    <div className="app">
+      <header className="app-header">
+        <h1 className="app-header__title">肌肉疼痛緩解指南</h1>
+        <p className="app-header__subtitle">點擊人體圖或快速入口，找到適合你的伸展與按摩方式</p>
+      </header>
+
+      <main className="app-main">
+        <div className="left-panel">
+          <BodyMap
+            view={view}
+            onViewChange={setView}
+            onRegionClick={handleRegionClick}
+          />
+          <QuickAccess onMuscleSelect={handleQuickAccessSelect} />
+        </div>
+
+        <div className="right-panel">
+          <MuscleSelector
+            regionId={selectedRegion}
+            selectedMuscleId={selectedMuscle}
+            onMuscleSelect={setSelectedMuscle}
+          />
+          <ContentPanel
+            muscleId={selectedMuscle}
+            muscleTitle={selectedMuscle ? getMuscleTitle(selectedMuscle) : null}
+          />
+        </div>
+      </main>
+
+      <footer className="app-footer">
+        <p>人體圖來源：Bougé / Wikimedia Commons，授權 CC BY-SA</p>
+      </footer>
     </div>
   )
 }
