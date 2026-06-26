@@ -1,73 +1,12 @@
-import { useEffect, useRef, useState } from 'react'
-
-// SVG viewBox: 513.88721 x 820.68377
-// Coordinate boundaries derived from Catalan text label positions in the SVG
-
-function classifyFront(x, y) {
-  if (y < 165) return 'neck'
-  if (y < 290) {
-    if (x < 168 || x > 348) return 'shoulder'
-    return 'chest'
-  }
-  if (y < 500) {
-    if (x < 158 || x > 355) return 'arm'
-    return 'core'
-  }
-  if (y < 660) return 'legs'
-  return 'legs'
-}
-
-function classifyBack(x, y) {
-  if (y < 165) return 'neck'
-  if (y < 290) {
-    if (x < 168 || x > 348) return 'shoulder'
-    return 'upper-back'
-  }
-  if (y < 500) {
-    if (x < 158 || x > 355) return 'arm'
-    return 'lower-back'
-  }
-  if (y < 580) return 'glute'
-  return 'legs'
-}
+import HotspotOverlay from './HotspotOverlay.jsx'
 
 const VIEW_LABELS = { front: '正面', back: '背面' }
 
 export default function BodyMap({ view, onViewChange, onRegionClick }) {
-  const containerRef = useRef(null)
-  const [svgContent, setSvgContent] = useState('')
-  const [loading, setLoading] = useState(true)
-
-  useEffect(() => {
-    setLoading(true)
-    const url =
-      view === 'front'
-        ? '/images/body/body-front.svg'
-        : '/images/body/body-back.svg'
-    fetch(url)
-      .then((r) => r.text())
-      .then((text) => {
-        setSvgContent(text)
-        setLoading(false)
-      })
-  }, [view])
-
-  const handleClick = (e) => {
-    const target = e.target
-    if (target.tagName.toLowerCase() !== 'path') return
-
-    const svgEl = containerRef.current?.querySelector('svg')
-    if (!svgEl) return
-
-    const rect = svgEl.getBoundingClientRect()
-    const vb = svgEl.viewBox.baseVal
-    const x = ((e.clientX - rect.left) / rect.width) * vb.width
-    const y = ((e.clientY - rect.top) / rect.height) * vb.height
-
-    const classify = view === 'front' ? classifyFront : classifyBack
-    const regionId = classify(x, y)
-    if (regionId) onRegionClick(regionId)
-  }
+  const imgSrc =
+    view === 'front'
+      ? '/images/body/body-front.svg'
+      : '/images/body/body-back.svg'
 
   return (
     <div className="body-map">
@@ -83,16 +22,14 @@ export default function BodyMap({ view, onViewChange, onRegionClick }) {
         ))}
       </div>
 
-      <div
-        ref={containerRef}
-        className="body-map__inline-svg"
-        onClick={handleClick}
-      >
-        {loading ? (
-          <div className="body-map__loading">載入中…</div>
-        ) : (
-          <div dangerouslySetInnerHTML={{ __html: svgContent }} />
-        )}
+      <div className="body-map__image-container" style={{ position: 'relative' }}>
+        <img
+          src={imgSrc}
+          alt={`人體${VIEW_LABELS[view]}肌肉圖`}
+          className="body-map__svg"
+          draggable={false}
+        />
+        <HotspotOverlay view={view} onRegionClick={onRegionClick} />
       </div>
     </div>
   )
