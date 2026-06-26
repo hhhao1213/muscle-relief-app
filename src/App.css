@@ -352,3 +352,39 @@
   line-height: 1.6;
   white-space: pre-line;
 }
+
+/* ── Inline SVG Body Map ────────────────────── */
+.body-map__inline-svg {
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.body-map__inline-svg svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Hide annotation layers (arrows, text) — keep only the Draw layer */
+.body-map__inline-svg #layer2,
+.body-map__inline-svg #layer3,
+.body-map__inline-svg #layer4 {
+  display: none;
+}
+
+/* Hover highlight on individual muscle paths */
+.body-map__inline-svg svg path:hover {
+  fill: rgba(59, 130, 246, 0.35) !important;
+  cursor: pointer;
+}
+
+.body-map__loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
