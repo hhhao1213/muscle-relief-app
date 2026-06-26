@@ -34,7 +34,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <h1 className="app-header__title">肌肉疼痛緩解指南</h1>
+        <h1 className="app-header__title">今天哪裡痠？</h1>
         <p className="app-header__subtitle">點擊人體圖或快速入口，找到適合你的伸展與按摩方式</p>
       </header>
 

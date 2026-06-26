@@ -5,11 +5,7 @@ const ALL_REGIONS = parseMuscles(musclesRaw)
 
 export default function MuscleSelector({ regionId, selectedMuscleId, onMuscleSelect }) {
   if (!regionId) {
-    return (
-      <div className="muscle-selector muscle-selector--empty">
-        <p>點擊左側人體圖，選擇疼痛部位</p>
-      </div>
-    )
+    return <div className="muscle-selector muscle-selector--empty" />
   }
 
   const region = ALL_REGIONS.find((r) => r.id === regionId)
