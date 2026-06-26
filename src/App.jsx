@@ -4,6 +4,7 @@ import { parseMuscles } from './data/loader.js'
 import BodyMap from './components/BodyMap.jsx'
 import MuscleSelector from './components/MuscleSelector.jsx'
 import ContentPanel from './components/ContentPanel.jsx'
+import QuickAccess from './components/QuickAccess.jsx'
 
 const ALL_REGIONS = parseMuscles(musclesRaw)
 
@@ -20,6 +21,11 @@ export default function App() {
   const [selectedRegion, setSelectedRegion] = useState(null)
   const [selectedMuscle, setSelectedMuscle] = useState(null)
 
+  function handleQuickAccessSelect(muscleId) {
+    setSelectedMuscle(muscleId)
+    setSelectedRegion(null)
+  }
+
   return (
     <div>
       <h1>Muscle Relief App</h1>
@@ -31,6 +37,7 @@ export default function App() {
           setSelectedMuscle(null)
         }}
       />
+      <QuickAccess onMuscleSelect={handleQuickAccessSelect} />
       <MuscleSelector
         regionId={selectedRegion}
         selectedMuscleId={selectedMuscle}
