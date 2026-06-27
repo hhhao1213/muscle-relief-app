@@ -51,6 +51,23 @@ image: massages/deltoid-roller.jpg
 側躺，將滾筒置於肩膀下方，利用身體重量緩慢前後滾動，
 找到緊繃點後停留 20 秒。
 
+# pectoralis-minor
+
+## [伸展] 胸小肌門框伸展
+image: stretches/pec-minor-doorway.jpg
+手肘彎曲 90 度扶住門框，手肘與肩同高，身體緩慢向前傾，
+感受胸部深層與肩膀前側拉伸，維持 30 秒。
+
+## [伸展] 仰躺滾筒開胸
+image: stretches/pec-minor-roller.jpg
+將滾筒縱向置於脊椎下方，雙手向兩側自然下垂，
+利用重力讓胸部緩慢開展，維持 1-2 分鐘。
+
+## [按摩] 指壓胸小肌
+image: massages/pec-minor-press.jpg
+用手指在鎖骨下方、胸大肌深層找到緊繃點，
+維持輕壓 10-15 秒後釋放，由內向外系統性尋找。
+
 # pectoralis-major
 
 ## [伸展] 胸肌門框伸展

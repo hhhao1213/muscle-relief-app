@@ -25,6 +25,9 @@ svg-zones: chest
 ## 胸大肌
 id: pectoralis-major
 
+## 胸小肌
+id: pectoralis-minor
+
 # 手臂
 region: arm
 svg-zones: arm-left, arm-right
