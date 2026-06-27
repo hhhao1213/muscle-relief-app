@@ -57,11 +57,8 @@ svg-zones: core
 ## 腹直肌
 id: rectus-abdominis
 
-## 腹外斜肌
-id: external-oblique
-
-## 腹內斜肌
-id: internal-oblique
+## 腹橫肌
+id: transversus-abdominis
 
 # 上背
 region: upper-back

@@ -164,19 +164,23 @@ image: massages/abs-massage.jpg
 仰臥屈膝，用手掌以順時針方向在腹部緩慢畫圓按摩，
 力道輕柔，有助於放鬆腹部肌肉與促進循環。
 
-# external-oblique
+# transversus-abdominis
 
-## [伸展] 側彎腹外斜肌拉伸
-image: stretches/oblique-side.jpg
-站立，一手扶腰，另一手向上舉起並向對側彎曲，
-感受腰側拉伸，維持 20-30 秒。換邊重複。
+## [伸展] 腹橫肌腹式呼吸放鬆
+image: stretches/ta-breathing.jpg
+仰臥屈膝，一手放胸口、一手放腹部，
+吸氣讓腹部自然隆起，吐氣時腹部緩慢下沉，
+重複 10-15 次，感受深層核心肌肉的放鬆與活化。
 
-# internal-oblique
+## [伸展] 貓牛式核心放鬆
+image: stretches/ta-cat-cow.jpg
+四足跪姿，吐氣時腹部向上拱起（貓式），輕輕收縮腹橫肌，
+吸氣時緩慢放鬆回中立位，重複 10 次。
 
-## [伸展] 旋轉腹內斜肌拉伸
-image: stretches/oblique-rotate.jpg
-坐在椅上，雙腳踩地，上身緩慢向一側旋轉，
-一手扶椅背輔助，維持 20 秒。換邊重複。
+## [按摩] 腹部輕壓放鬆
+image: massages/ta-massage.jpg
+仰臥屈膝，用手指輕柔按壓下腹兩側（髂骨內側），
+找到緊繃感後輕壓停留 10-15 秒，幫助深層筋膜放鬆。
 
 # psoas-iliac
 
