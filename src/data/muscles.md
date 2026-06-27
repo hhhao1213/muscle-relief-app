@@ -63,9 +63,6 @@ id: external-oblique
 ## 腹內斜肌
 id: internal-oblique
 
-## 髂腰肌
-id: psoas-iliac
-
 # 上背
 region: upper-back
 svg-zones: upper-back
@@ -101,6 +98,9 @@ id: gluteus-maximus
 
 ## 臀小肌
 id: gluteus-minimus
+
+## 髂腰肌
+id: psoas-iliac
 
 # 大腿
 region: thigh
