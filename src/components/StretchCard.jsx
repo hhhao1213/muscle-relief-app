@@ -1,7 +1,7 @@
 export default function StretchCard({ title, image, description }) {
   return (
     <div className="card card--stretch">
-      <span className="card__badge card__badge--stretch">伸展</span>
+      <span className="card__badge card__badge--stretch">拉筋</span>
       {image && (
         <img
           src={`/images/${image}`}

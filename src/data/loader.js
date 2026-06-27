@@ -53,10 +53,11 @@ export function parseContent(raw) {
       const iLines = iBlock.trim().split('\n')
       const header = iLines[0].replace(/^#+\s*/, '').trim()
 
-      const typeMatch = header.match(/^\[(伸展|按摩)\]\s*(.+)$/)
+      const typeMatch = header.match(/^\[(拉筋|按摩|檢測)\]\s*(.+)$/)
       if (!typeMatch) continue
 
-      const type = typeMatch[1] === '伸展' ? 'stretch' : 'massage'
+      const typeMap = { '拉筋': 'stretch', '按摩': 'massage', '檢測': 'check' }
+      const type = typeMap[typeMatch[1]]
       const title = typeMatch[2].trim()
 
       const imageMatch = iBlock.match(/^image:\s*(.+)$/m)

@@ -304,6 +304,10 @@
   border-left-color: var(--color-massage);
 }
 
+.card--check {
+  border-left-color: #10b981;
+}
+
 .card__badge {
   display: inline-block;
   padding: .125rem .5rem;
@@ -321,6 +325,11 @@
 .card__badge--massage {
   background: #fce7f3;
   color: var(--color-massage);
+}
+
+.card__badge--check {
+  background: #d1fae5;
+  color: #10b981;
 }
 
 .card__image {

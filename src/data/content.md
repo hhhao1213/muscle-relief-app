@@ -1,11 +1,11 @@
 # sternocleidomastoid
 
-## [伸展] 頸部側向拉伸
+## [拉筋] 頸部側向拉伸
 image: stretches/neck-side.jpg
 頭部緩慢向右側傾斜，左手輕放在頭頂輔助，維持 20-30 秒。
 換邊重複。感受頸部側面肌肉伸展。
 
-## [伸展] 頸部前後拉伸
+## [拉筋] 頸部前後拉伸
 image: stretches/neck-forward.jpg
 下巴緩慢靠近胸口，維持 20 秒感受頸後拉伸。
 接著抬頭望向天花板，維持 10 秒。
@@ -17,7 +17,7 @@ image: massages/neck-press.jpg
 
 # splenius-capitis
 
-## [伸展] 頸部旋轉拉伸
+## [拉筋] 頸部旋轉拉伸
 image: stretches/neck-rotate.jpg
 頭部緩慢轉向一側，下巴略微下壓，感受頸後斜向拉伸，維持 20-30 秒。
 換邊重複。
@@ -29,7 +29,7 @@ image: massages/splenius-press.jpg
 
 # levator-scapulae
 
-## [伸展] 提肩胛肌拉伸
+## [拉筋] 提肩胛肌拉伸
 image: stretches/levator-stretch.jpg
 頭部傾向一側，同時將同側手放在背後，讓肩膀下沉，
 另一手輕放頭頂輔助，維持 30 秒。換邊重複。
@@ -41,12 +41,12 @@ image: massages/levator-knead.jpg
 
 # deep-cervical-flexors
 
-## [伸展] 頸部點頭收下巴
+## [拉筋] 頸部點頭收下巴
 image: stretches/dcf-chin-tuck.jpg
 坐姿挺胸，下巴緩慢向後收（不是低頭），感受頸部後側輕微拉伸，
 維持 5-10 秒後放鬆，重複 10 次。這是活化深層頸屈肌的基本動作。
 
-## [伸展] 仰臥頸部拉伸
+## [拉筋] 仰臥頸部拉伸
 image: stretches/dcf-supine.jpg
 仰臥，頸部自然放鬆貼地，緩慢做收下巴動作，
 感受頸椎後側輕微伸展，維持 10 秒，重複 10 次。
@@ -58,12 +58,12 @@ image: massages/dcf-suboccipital.jpg
 
 # rotator-cuff
 
-## [伸展] 肩旋轉肌後側拉伸
+## [拉筋] 肩旋轉肌後側拉伸
 image: stretches/rotator-cross.jpg
 一手臂水平橫越胸前，另一手從手肘處輔助向身體拉近，
 感受肩膀後側深層拉伸，維持 30 秒。換邊重複。
 
-## [伸展] 門框肩部外旋伸展
+## [拉筋] 門框肩部外旋伸展
 image: stretches/rotator-doorway.jpg
 手肘彎曲 90 度，前臂靠在門框上，
 身體緩慢向前傾並輕微旋轉，感受肩膀前側拉伸，維持 20-30 秒。
@@ -75,7 +75,7 @@ image: massages/rotator-ball.jpg
 
 # deltoid
 
-## [伸展] 三角肌水平內收拉伸
+## [拉筋] 三角肌水平內收拉伸
 image: stretches/deltoid-cross.jpg
 將一手臂水平橫越胸前，另一手從手肘處輔助向身體拉近，
 維持 20-30 秒。感受肩膀後側延伸。
@@ -87,12 +87,12 @@ image: massages/deltoid-roller.jpg
 
 # pectoralis-minor
 
-## [伸展] 胸小肌門框伸展
+## [拉筋] 胸小肌門框伸展
 image: stretches/pec-minor-doorway.jpg
 手肘彎曲 90 度扶住門框，手肘與肩同高，身體緩慢向前傾，
 感受胸部深層與肩膀前側拉伸，維持 30 秒。
 
-## [伸展] 仰躺滾筒開胸
+## [拉筋] 仰躺滾筒開胸
 image: stretches/pec-minor-roller.jpg
 將滾筒縱向置於脊椎下方，雙手向兩側自然下垂，
 利用重力讓胸部緩慢開展，維持 1-2 分鐘。
@@ -104,12 +104,12 @@ image: massages/pec-minor-press.jpg
 
 # pectoralis-major
 
-## [伸展] 胸肌門框伸展
+## [拉筋] 胸肌門框伸展
 image: stretches/chest-doorway.jpg
 雙手扶住門框兩側（與肩同高），身體緩慢向前傾，
 感受胸口中央擴張，維持 30 秒。
 
-## [伸展] 雙手背後十指交扣
+## [拉筋] 雙手背後十指交扣
 image: stretches/chest-clasp.jpg
 雙手在背後十指交扣，肩胛骨向內夾，挺胸，
 維持 20-30 秒。
@@ -121,7 +121,7 @@ image: massages/chest-press.jpg
 
 # biceps
 
-## [伸展] 二頭肌牆壁伸展
+## [拉筋] 二頭肌牆壁伸展
 image: stretches/biceps-wall.jpg
 手掌貼牆，拇指朝下，手臂打直，身體緩慢向反方向轉，
 感受上臂前側拉伸，維持 20-30 秒。
@@ -133,14 +133,14 @@ image: massages/biceps-press.jpg
 
 # brachialis
 
-## [伸展] 肱肌伸展
+## [拉筋] 肱肌伸展
 image: stretches/brachialis-stretch.jpg
 手臂向後伸直，掌心朝上，用另一手輕輕向下壓手腕，
 維持 20 秒，感受上臂前側深層伸展。
 
 # triceps
 
-## [伸展] 三頭肌過頭拉伸
+## [拉筋] 三頭肌過頭拉伸
 image: stretches/triceps-overhead.jpg
 一手舉過頭頂，手肘彎曲讓手掌放在背部，
 另一手輕壓手肘向後下方，維持 20-30 秒。換邊重複。
@@ -152,7 +152,7 @@ image: massages/triceps-roller.jpg
 
 # pronator-teres
 
-## [伸展] 前臂旋後伸展
+## [拉筋] 前臂旋後伸展
 image: stretches/pronator-stretch.jpg
 手臂向前伸直，掌心朝上，用另一手輕輕輔助將前臂向外旋轉，
 維持 20 秒，感受前臂內側拉伸。
@@ -164,14 +164,14 @@ image: massages/pronator-press.jpg
 
 # supinator
 
-## [伸展] 前臂旋前伸展
+## [拉筋] 前臂旋前伸展
 image: stretches/supinator-stretch.jpg
 手臂向前伸直，掌心朝下，用另一手輕輔助前臂向內旋轉，
 維持 20 秒，感受前臂外側拉伸。
 
 # rectus-abdominis
 
-## [伸展] 眼鏡蛇式腹部伸展
+## [拉筋] 眼鏡蛇式腹部伸展
 image: stretches/abs-cobra.jpg
 俯臥，雙手置於胸側，緩慢撐起上身，骨盆貼地，
 感受腹部前側拉伸，維持 20-30 秒。
@@ -183,13 +183,13 @@ image: massages/abs-massage.jpg
 
 # transversus-abdominis
 
-## [伸展] 腹橫肌腹式呼吸放鬆
+## [拉筋] 腹橫肌腹式呼吸放鬆
 image: stretches/ta-breathing.jpg
 仰臥屈膝，一手放胸口、一手放腹部，
 吸氣讓腹部自然隆起，吐氣時腹部緩慢下沉，
 重複 10-15 次，感受深層核心肌肉的放鬆與活化。
 
-## [伸展] 貓牛式核心放鬆
+## [拉筋] 貓牛式核心放鬆
 image: stretches/ta-cat-cow.jpg
 四足跪姿，吐氣時腹部向上拱起（貓式），輕輕收縮腹橫肌，
 吸氣時緩慢放鬆回中立位，重複 10 次。
@@ -201,7 +201,7 @@ image: massages/ta-massage.jpg
 
 # psoas-iliac
 
-## [伸展] 跪姿髂腰肌拉伸
+## [拉筋] 跪姿髂腰肌拉伸
 image: stretches/psoas-lunge.jpg
 單膝跪地，前腳踩穩，重心緩慢前移，
 感受後腳髖關節前側深層拉伸，維持 30 秒。膝蓋不超過腳尖。
@@ -213,12 +213,12 @@ image: massages/psoas-roller.jpg
 
 # quadratus-lumborum
 
-## [伸展] 側臥腰方肌拉伸
+## [拉筋] 側臥腰方肌拉伸
 image: stretches/ql-side.jpg
 側臥，下方腳伸直，上方腳彎曲放在前方，
 上方手臂向頭頂延伸，感受腰側深層拉伸，維持 30 秒。換邊重複。
 
-## [伸展] 站姿側彎拉伸
+## [拉筋] 站姿側彎拉伸
 image: stretches/ql-standing.jpg
 站立雙腳與肩同寬，一手扶腰，另一手向上舉起緩慢向對側彎，
 感受腰部側面拉伸，維持 20-30 秒。換邊重複。
@@ -230,12 +230,12 @@ image: massages/ql-roller.jpg
 
 # upper-trapezius
 
-## [伸展] 上斜方肌側拉
+## [拉筋] 上斜方肌側拉
 image: stretches/trap-side.jpg
 頭部傾向一側，同時將對側手放在背後或向下延伸，
 維持 30 秒，感受肩頸連接處拉伸。換邊重複。
 
-## [伸展] 肩頸前傾拉伸
+## [拉筋] 肩頸前傾拉伸
 image: stretches/trap-forward.jpg
 雙手在頭後交扣，低頭讓頭部重量自然向下拉伸，
 維持 20-30 秒。
@@ -247,12 +247,12 @@ image: massages/trap-knead.jpg
 
 # lower-trapezius
 
-## [伸展] 下斜方肌手臂上舉伸展
+## [拉筋] 下斜方肌手臂上舉伸展
 image: stretches/lower-trap-reach.jpg
 站立或坐姿，雙手向斜上方舉起（約 Y 字形），
 肩胛骨向下內夾，感受中下背拉伸，維持 20-30 秒。
 
-## [伸展] 俯臥 Y 字伸展
+## [拉筋] 俯臥 Y 字伸展
 image: stretches/lower-trap-y.jpg
 俯臥，雙手向斜上方伸直呈 Y 字，拇指朝上，
 緩慢將手臂抬離地面，感受下斜方肌收縮與對側伸展，維持 10 秒，重複 10 次。
@@ -264,7 +264,7 @@ image: massages/lower-trap-roller.jpg
 
 # rhomboids
 
-## [伸展] 菱形肌跨胸拉伸
+## [拉筋] 菱形肌跨胸拉伸
 image: stretches/rhomboid-cross.jpg
 雙手交叉環抱自己，盡量讓肩胛骨向兩側展開，
 低頭感受上背中央拉伸，維持 30 秒。
@@ -276,12 +276,12 @@ image: massages/rhomboid-ball.jpg
 
 # latissimus-dorsi
 
-## [伸展] 背闊肌側拉伸展
+## [拉筋] 背闊肌側拉伸展
 image: stretches/lat-side.jpg
 站立，一手抓住固定物（如門框），身體緩慢向側後方傾，
 感受腋下到腰側的大片拉伸，維持 30 秒。換邊重複。
 
-## [伸展] 四足跪姿背闊肌拉伸
+## [拉筋] 四足跪姿背闊肌拉伸
 image: stretches/lat-quadruped.jpg
 四足跪姿，一手向前伸展貼地，臀部緩慢向後坐向腳跟，
 感受側背深層拉伸，維持 30 秒。換邊重複。
@@ -293,7 +293,7 @@ image: massages/lat-roller.jpg
 
 # serratus-anterior
 
-## [伸展] 前鋸肌側彎伸展
+## [拉筋] 前鋸肌側彎伸展
 image: stretches/serratus-side.jpg
 站立，一手向上舉高貼牆，身體向對側緩慢側彎，
 感受腋下至肋骨側面的拉伸，維持 30 秒。換邊重複。
@@ -305,12 +305,12 @@ image: massages/serratus-press.jpg
 
 # erector-spinae
 
-## [伸展] 貓牛式脊椎活動
+## [拉筋] 貓牛式脊椎活動
 image: stretches/back-cat-cow.jpg
 四足跪姿，吸氣時背部下沉（牛式），吐氣時背部拱起（貓式），
 各維持 3-5 秒，重複 10 次。
 
-## [伸展] 仰臥抱膝
+## [拉筋] 仰臥抱膝
 image: stretches/back-knees-to-chest.jpg
 仰臥，雙膝抱向胸口，輕輕左右搖晃，維持 30 秒。
 感受下背放鬆。
@@ -322,7 +322,7 @@ image: massages/back-roller.jpg
 
 # gluteus-maximus
 
-## [伸展] 仰臥臀部拉伸（4字形）
+## [拉筋] 仰臥臀部拉伸（4字形）
 image: stretches/glute-figure4.jpg
 仰臥，一腳踝放在對側大腿上，雙手抱住對側大腿後側，
 緩慢向胸口拉，感受臀部深層拉伸，維持 30 秒。換邊重複。
@@ -334,7 +334,7 @@ image: massages/glute-roller.jpg
 
 # gluteus-minimus
 
-## [伸展] 臀小肌側臥拉伸
+## [拉筋] 臀小肌側臥拉伸
 image: stretches/glute-min-stretch.jpg
 側臥，上方腳彎曲跨過另一腳放在地上，
 緩慢將膝蓋往地板方向壓，感受臀部側面拉伸，維持 30 秒。
@@ -346,12 +346,12 @@ image: massages/glute-min-ball.jpg
 
 # piriformis
 
-## [伸展] 仰臥梨狀肌拉伸（4 字形）
+## [拉筋] 仰臥梨狀肌拉伸（4 字形）
 image: stretches/piriformis-figure4.jpg
 仰臥，一腳踝放在對側大腿上，雙手抱住對側大腿後側，
 緩慢向胸口拉，感受臀部深層拉伸，維持 30-60 秒。換邊重複。
 
-## [伸展] 坐姿梨狀肌拉伸
+## [拉筋] 坐姿梨狀肌拉伸
 image: stretches/piriformis-seated.jpg
 坐在椅上，一腳踝放在對側膝蓋上，身體緩慢向前傾，
 感受臀部深層至髖部外側拉伸，維持 30 秒。換邊重複。
@@ -363,12 +363,12 @@ image: massages/piriformis-ball.jpg
 
 # quadriceps
 
-## [伸展] 站姿股四頭肌拉伸
+## [拉筋] 站姿股四頭肌拉伸
 image: stretches/quad-standing.jpg
 單腳站立，將另一腳腳踝往臀部方向拉，膝蓋保持朝下，
 維持 30 秒。感受大腿前側明顯伸展。可扶牆保持平衡。
 
-## [伸展] 跪姿弓箭步拉伸
+## [拉筋] 跪姿弓箭步拉伸
 image: stretches/quad-lunge.jpg
 單膝跪地，前腳踩穩，重心緩慢前移直到感受到後腳大腿前側伸展，
 維持 30 秒。膝蓋不要超過腳尖。
@@ -380,14 +380,14 @@ image: massages/quad-roller.jpg
 
 # sartorius
 
-## [伸展] 縫匠肌蝴蝶式拉伸
+## [拉筋] 縫匠肌蝴蝶式拉伸
 image: stretches/sartorius-butterfly.jpg
 坐地，雙腳腳掌相對合攏，雙手輕壓膝蓋向地板，
 感受大腿內側到前側拉伸，維持 30 秒。
 
 # adductors
 
-## [伸展] 站姿內收肌拉伸
+## [拉筋] 站姿內收肌拉伸
 image: stretches/adductor-side.jpg
 雙腳開立比肩寬，重心移向一側，另一腳伸直，
 感受伸直腳的大腿內側拉伸，維持 30 秒。換邊重複。
@@ -399,12 +399,12 @@ image: massages/adductor-roller.jpg
 
 # biceps-femoris
 
-## [伸展] 坐姿前彎（腿後腱）
+## [拉筋] 坐姿前彎（腿後腱）
 image: stretches/hamstring-seated.jpg
 雙腳伸直坐地，緩慢向前彎曲，手指盡量碰腳尖，
 維持 30 秒。感受大腿後側伸展。背部保持平直。
 
-## [伸展] 仰臥單腳拉伸
+## [拉筋] 仰臥單腳拉伸
 image: stretches/hamstring-lying.jpg
 仰臥，一腳抬起，雙手扶住大腿後側，緩慢將腿拉向胸口，
 膝蓋可微彎，維持 30 秒。
@@ -416,26 +416,26 @@ image: massages/hamstring-roller.jpg
 
 # semimembranosus
 
-## [伸展] 半膜肌站姿伸展
+## [拉筋] 半膜肌站姿伸展
 image: stretches/semimembranosus-stretch.jpg
 一腳向前踩在低台上，腳尖朝上，身體緩慢向前傾，
 感受大腿後側內側拉伸，維持 30 秒。換邊重複。
 
 # semitendinosus
 
-## [伸展] 半腱肌伸展
+## [拉筋] 半腱肌伸展
 image: stretches/semitendinosus-stretch.jpg
 坐姿，一腳伸直，腳尖朝上，身體向前傾向伸直腳，
 感受大腿後側內側拉伸，維持 30 秒。換邊重複。
 
 # it-band
 
-## [伸展] 站姿髂脛束側拉
+## [拉筋] 站姿髂脛束側拉
 image: stretches/itband-standing.jpg
 站立，一腳交叉到另一腳後方，重心移向前腳，
 身體向交叉腳的對側側彎，感受大腿外側拉伸，維持 30 秒。換邊重複。
 
-## [伸展] 側臥髂脛束拉伸
+## [拉筋] 側臥髂脛束拉伸
 image: stretches/itband-sidelying.jpg
 側臥，上方腳向後屈膝，用同側手抓住腳踝，
 膝蓋緩慢向下沉，感受大腿外側拉伸，維持 30 秒。
@@ -447,7 +447,7 @@ image: massages/itband-roller.jpg
 
 # popliteus
 
-## [伸展] 膕旁肌伸展（屈膝旋轉）
+## [拉筋] 膕旁肌伸展（屈膝旋轉）
 image: stretches/popliteus-stretch.jpg
 坐姿，一腳伸直，將腳踝放在另一腳膝蓋上，
 緩慢向前傾並輕壓伸直腳膝蓋向外旋轉，維持 20 秒。換邊重複。
@@ -459,12 +459,12 @@ image: massages/popliteus-press.jpg
 
 # gastrocnemius
 
-## [伸展] 牆壁小腿拉伸
+## [拉筋] 牆壁小腿拉伸
 image: stretches/calf-wall.jpg
 面對牆壁站立，一腳向後踩，腳跟貼地，身體緩慢向前傾，
 感受後腳小腿拉伸，維持 30 秒。
 
-## [伸展] 階梯小腿下沉
+## [拉筋] 階梯小腿下沉
 image: stretches/calf-step.jpg
 腳掌前半踩在台階邊緣，腳跟緩慢下沉至低於台階面，
 維持 20-30 秒。
@@ -476,7 +476,7 @@ image: massages/calf-roller.jpg
 
 # soleus
 
-## [伸展] 屈膝小腿拉伸（比目魚肌）
+## [拉筋] 屈膝小腿拉伸（比目魚肌）
 image: stretches/soleus-stretch.jpg
 面對牆壁，一腳向後踩，膝蓋微彎，腳跟貼地，
 身體重心前移，感受小腿後側深層拉伸，維持 30 秒。
@@ -488,7 +488,7 @@ image: massages/soleus-press.jpg
 
 # tibialis-anterior
 
-## [伸展] 脛骨前肌伸展
+## [拉筋] 脛骨前肌伸展
 image: stretches/tibialis-stretch.jpg
 站立，一腳腳背朝下輕放地面，緩慢彎曲膝蓋向前，
 感受小腿前側拉伸，維持 20-30 秒。換邊重複。
@@ -500,7 +500,7 @@ image: massages/tibialis-press.jpg
 
 # peroneus-longus
 
-## [伸展] 腓骨長肌伸展
+## [拉筋] 腓骨長肌伸展
 image: stretches/peroneus-stretch.jpg
 坐姿，一腳放在對側膝蓋上，用手將腳踝向內翻，
 感受小腿外側拉伸，維持 20-30 秒。換邊重複。
