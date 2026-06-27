@@ -102,9 +102,9 @@ id: gluteus-maximus
 ## 臀小肌
 id: gluteus-minimus
 
-# 腿部
-region: legs
-svg-zones: thigh-left, thigh-right, hamstring-left, hamstring-right, calf-left, calf-right
+# 大腿
+region: thigh
+svg-zones: thigh-left, thigh-right, hamstring-left, hamstring-right
 
 ## 股四頭肌
 id: quadriceps
@@ -123,6 +123,10 @@ id: semimembranosus
 
 ## 半腱肌
 id: semitendinosus
+
+# 小腿
+region: calf
+svg-zones: calf-left, calf-right
 
 ## 腓腸肌
 id: gastrocnemius

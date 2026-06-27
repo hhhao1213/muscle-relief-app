@@ -65,7 +65,7 @@ export const hotspots = {
     },
     {
       id: 'thigh-left-f',
-      regionId: 'legs',
+      regionId: 'thigh',
       label: '左大腿',
       top: '53%',
       left: '28%',
@@ -74,7 +74,7 @@ export const hotspots = {
     },
     {
       id: 'thigh-right-f',
-      regionId: 'legs',
+      regionId: 'thigh',
       label: '右大腿',
       top: '53%',
       left: '45%',
@@ -83,7 +83,7 @@ export const hotspots = {
     },
     {
       id: 'calf-left-f',
-      regionId: 'legs',
+      regionId: 'calf',
       label: '左小腿',
       top: '71%',
       left: '28%',
@@ -92,7 +92,7 @@ export const hotspots = {
     },
     {
       id: 'calf-right-f',
-      regionId: 'legs',
+      regionId: 'calf',
       label: '右小腿',
       top: '71%',
       left: '46%',
@@ -175,7 +175,7 @@ export const hotspots = {
     },
     {
       id: 'hamstring-left-b',
-      regionId: 'legs',
+      regionId: 'thigh',
       label: '左腿後腱',
       top: '65%',
       left: '28%',
@@ -184,7 +184,7 @@ export const hotspots = {
     },
     {
       id: 'hamstring-right-b',
-      regionId: 'legs',
+      regionId: 'thigh',
       label: '右腿後腱',
       top: '65%',
       left: '46%',
@@ -193,7 +193,7 @@ export const hotspots = {
     },
     {
       id: 'calf-left-b',
-      regionId: 'legs',
+      regionId: 'calf',
       label: '左小腿',
       top: '79%',
       left: '28%',
@@ -202,7 +202,7 @@ export const hotspots = {
     },
     {
       id: 'calf-right-b',
-      regionId: 'legs',
+      regionId: 'calf',
       label: '右小腿',
       top: '79%',
       left: '46%',
