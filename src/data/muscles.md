@@ -21,6 +21,9 @@ svg-zones: shoulder-left, shoulder-right
 ## 三角肌
 id: deltoid
 
+## 肩旋轉肌群
+id: rotator-cuff
+
 # 胸部
 region: chest
 svg-zones: chest
@@ -86,6 +89,9 @@ svg-zones: lower-back
 ## 豎脊肌
 id: erector-spinae
 
+## 腰方肌
+id: quadratus-lumborum
+
 # 臀部
 region: glute
 svg-zones: glute
@@ -98,6 +104,9 @@ id: gluteus-minimus
 
 ## 髂腰肌
 id: psoas-iliac
+
+## 梨狀肌
+id: piriformis
 
 # 大腿
 region: thigh
@@ -120,6 +129,12 @@ id: semimembranosus
 
 ## 半腱肌
 id: semitendinosus
+
+## 髂脛束
+id: it-band
+
+## 膕旁肌
+id: popliteus
 
 # 小腿
 region: calf

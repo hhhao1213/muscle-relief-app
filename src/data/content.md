@@ -56,6 +56,23 @@ image: massages/dcf-suboccipital.jpg
 雙手手指置於頭骨後下緣（枕骨），以輕柔畫圓方式按壓，
 每個點停留 10-15 秒，有助於放鬆深層頸部張力。
 
+# rotator-cuff
+
+## [伸展] 肩旋轉肌後側拉伸
+image: stretches/rotator-cross.jpg
+一手臂水平橫越胸前，另一手從手肘處輔助向身體拉近，
+感受肩膀後側深層拉伸，維持 30 秒。換邊重複。
+
+## [伸展] 門框肩部外旋伸展
+image: stretches/rotator-doorway.jpg
+手肘彎曲 90 度，前臂靠在門框上，
+身體緩慢向前傾並輕微旋轉，感受肩膀前側拉伸，維持 20-30 秒。
+
+## [按摩] 網球放鬆旋轉肌群
+image: massages/rotator-ball.jpg
+背靠牆，將網球置於肩胛骨後方偏外側，
+利用牆壁與身體重量輕壓，緩慢移動找到緊繃點停留 20 秒。
+
 # deltoid
 
 ## [伸展] 三角肌水平內收拉伸
@@ -194,6 +211,23 @@ image: massages/psoas-roller.jpg
 俯臥，滾筒置於髖關節前側（大腿與腹部交界），
 緩慢左右移動，找到緊繃點後停留 20 秒。
 
+# quadratus-lumborum
+
+## [伸展] 側臥腰方肌拉伸
+image: stretches/ql-side.jpg
+側臥，下方腳伸直，上方腳彎曲放在前方，
+上方手臂向頭頂延伸，感受腰側深層拉伸，維持 30 秒。換邊重複。
+
+## [伸展] 站姿側彎拉伸
+image: stretches/ql-standing.jpg
+站立雙腳與肩同寬，一手扶腰，另一手向上舉起緩慢向對側彎，
+感受腰部側面拉伸，維持 20-30 秒。換邊重複。
+
+## [按摩] 滾筒放鬆腰側
+image: massages/ql-roller.jpg
+側臥，滾筒置於腰部側面（髂骨上方），
+緩慢前後移動，找到緊繃點後停留 20-30 秒。
+
 # upper-trapezius
 
 ## [伸展] 上斜方肌側拉
@@ -310,6 +344,23 @@ image: massages/glute-min-ball.jpg
 坐在網球上，偏向臀部外側，緩慢移動找到緊繃點，
 停留 20 秒後換位置。
 
+# piriformis
+
+## [伸展] 仰臥梨狀肌拉伸（4 字形）
+image: stretches/piriformis-figure4.jpg
+仰臥，一腳踝放在對側大腿上，雙手抱住對側大腿後側，
+緩慢向胸口拉，感受臀部深層拉伸，維持 30-60 秒。換邊重複。
+
+## [伸展] 坐姿梨狀肌拉伸
+image: stretches/piriformis-seated.jpg
+坐在椅上，一腳踝放在對側膝蓋上，身體緩慢向前傾，
+感受臀部深層至髖部外側拉伸，維持 30 秒。換邊重複。
+
+## [按摩] 網球放鬆梨狀肌
+image: massages/piriformis-ball.jpg
+坐在網球上，偏向臀部中央偏外側，找到深層痠痛點，
+停留 20-30 秒後緩慢移動換位置。
+
 # quadriceps
 
 ## [伸展] 站姿股四頭肌拉伸
@@ -376,6 +427,35 @@ image: stretches/semimembranosus-stretch.jpg
 image: stretches/semitendinosus-stretch.jpg
 坐姿，一腳伸直，腳尖朝上，身體向前傾向伸直腳，
 感受大腿後側內側拉伸，維持 30 秒。換邊重複。
+
+# it-band
+
+## [伸展] 站姿髂脛束側拉
+image: stretches/itband-standing.jpg
+站立，一腳交叉到另一腳後方，重心移向前腳，
+身體向交叉腳的對側側彎，感受大腿外側拉伸，維持 30 秒。換邊重複。
+
+## [伸展] 側臥髂脛束拉伸
+image: stretches/itband-sidelying.jpg
+側臥，上方腳向後屈膝，用同側手抓住腳踝，
+膝蓋緩慢向下沉，感受大腿外側拉伸，維持 30 秒。
+
+## [按摩] 滾筒放鬆髂脛束
+image: massages/itband-roller.jpg
+側臥，滾筒置於大腿外側，從髖部緩慢滾至膝蓋上方，
+找到痠痛點後停留 20-30 秒。避免直接壓在膝關節上。
+
+# popliteus
+
+## [伸展] 膕旁肌伸展（屈膝旋轉）
+image: stretches/popliteus-stretch.jpg
+坐姿，一腳伸直，將腳踝放在另一腳膝蓋上，
+緩慢向前傾並輕壓伸直腳膝蓋向外旋轉，維持 20 秒。換邊重複。
+
+## [按摩] 指壓膝後窩
+image: massages/popliteus-press.jpg
+坐姿屈膝，用拇指輕壓膝蓋後方（膝窩）兩側肌腱旁的肌肉，
+找到緊繃點後停留 10-15 秒，力道輕柔避免壓迫血管。
 
 # gastrocnemius
 
