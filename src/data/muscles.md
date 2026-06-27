@@ -11,6 +11,9 @@ id: splenius-capitis
 ## 肩胛提肌
 id: levator-scapulae
 
+## 深層頸屈肌
+id: deep-cervical-flexors
+
 # 肩膀
 region: shoulder
 svg-zones: shoulder-left, shoulder-right

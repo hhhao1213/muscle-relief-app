@@ -39,6 +39,23 @@ image: massages/levator-knead.jpg
 用對側手的手指捏住頸肩交界處，緩慢揉捏 1-2 分鐘。
 可同時輕輕轉動頭部以加強放鬆效果。
 
+# deep-cervical-flexors
+
+## [伸展] 頸部點頭收下巴
+image: stretches/dcf-chin-tuck.jpg
+坐姿挺胸，下巴緩慢向後收（不是低頭），感受頸部後側輕微拉伸，
+維持 5-10 秒後放鬆，重複 10 次。這是活化深層頸屈肌的基本動作。
+
+## [伸展] 仰臥頸部拉伸
+image: stretches/dcf-supine.jpg
+仰臥，頸部自然放鬆貼地，緩慢做收下巴動作，
+感受頸椎後側輕微伸展，維持 10 秒，重複 10 次。
+
+## [按摩] 枕骨下緣指壓
+image: massages/dcf-suboccipital.jpg
+雙手手指置於頭骨後下緣（枕骨），以輕柔畫圓方式按壓，
+每個點停留 10-15 秒，有助於放鬆深層頸部張力。
+
 # deltoid
 
 ## [伸展] 三角肌水平內收拉伸
