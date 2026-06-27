@@ -219,6 +219,18 @@ image: massages/lat-roller.jpg
 側躺，滾筒置於腋下至腰部之間，緩慢前後滾動，
 找到緊繃點後停留 20-30 秒。
 
+# serratus-anterior
+
+## [伸展] 前鋸肌側彎伸展
+image: stretches/serratus-side.jpg
+站立，一手向上舉高貼牆，身體向對側緩慢側彎，
+感受腋下至肋骨側面的拉伸，維持 30 秒。換邊重複。
+
+## [按摩] 指壓前鋸肌
+image: massages/serratus-press.jpg
+手臂抬起，用另一手手指沿肋骨外側（腋下下方）按壓，
+找到緊繃點後停留 10-15 秒，由上往下系統性移動。
+
 # erector-spinae
 
 ## [伸展] 貓牛式脊椎活動

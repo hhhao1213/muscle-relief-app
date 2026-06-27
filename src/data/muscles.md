@@ -76,6 +76,9 @@ id: rhomboids
 ## 背闊肌
 id: latissimus-dorsi
 
+## 前鋸肌
+id: serratus-anterior
+
 # 下背
 region: lower-back
 svg-zones: lower-back
