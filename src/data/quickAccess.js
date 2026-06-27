@@ -18,7 +18,7 @@ export const quickAccess = [
     label: '學生族',
     muscles: [
       'sternocleidomastoid',
-      'trapezius',
+      'upper-trapezius',
       'rhomboids',
       'levator-scapulae',
       'erector-spinae',

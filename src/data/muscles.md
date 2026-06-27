@@ -67,8 +67,11 @@ id: psoas-iliac
 region: upper-back
 svg-zones: upper-back
 
-## 斜方肌
-id: trapezius
+## 上斜方肌
+id: upper-trapezius
+
+## 下斜方肌
+id: lower-trapezius
 
 ## 菱形肌
 id: rhomboids

@@ -173,12 +173,12 @@ image: massages/psoas-roller.jpg
 俯臥，滾筒置於髖關節前側（大腿與腹部交界），
 緩慢左右移動，找到緊繃點後停留 20 秒。
 
-# trapezius
+# upper-trapezius
 
-## [伸展] 斜方肌側拉
+## [伸展] 上斜方肌側拉
 image: stretches/trap-side.jpg
 頭部傾向一側，同時將對側手放在背後或向下延伸，
-維持 30 秒，感受肩頸連接處拉伸。
+維持 30 秒，感受肩頸連接處拉伸。換邊重複。
 
 ## [伸展] 肩頸前傾拉伸
 image: stretches/trap-forward.jpg
@@ -187,8 +187,25 @@ image: stretches/trap-forward.jpg
 
 ## [按摩] 肩頸捏揉放鬆
 image: massages/trap-knead.jpg
-用對側手的手指與拇指捏住斜方肌上緣，緩慢揉捏 1-2 分鐘。
+用對側手的手指與拇指捏住上斜方肌（肩頸交界處），緩慢揉捏 1-2 分鐘。
 可請他人協助以獲得更深層放鬆。
+
+# lower-trapezius
+
+## [伸展] 下斜方肌手臂上舉伸展
+image: stretches/lower-trap-reach.jpg
+站立或坐姿，雙手向斜上方舉起（約 Y 字形），
+肩胛骨向下內夾，感受中下背拉伸，維持 20-30 秒。
+
+## [伸展] 俯臥 Y 字伸展
+image: stretches/lower-trap-y.jpg
+俯臥，雙手向斜上方伸直呈 Y 字，拇指朝上，
+緩慢將手臂抬離地面，感受下斜方肌收縮與對側伸展，維持 10 秒，重複 10 次。
+
+## [按摩] 滾筒放鬆中下背
+image: massages/lower-trap-roller.jpg
+仰臥，將滾筒橫置於肩胛骨下緣（中背位置），
+雙手托頭，緩慢上下移動，找到緊繃點後停留 20 秒。
 
 # rhomboids
 
