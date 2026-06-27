@@ -5,10 +5,10 @@ svg-zones: neck
 ## 胸鎖乳突肌
 id: sternocleidomastoid
 
-## 頭夾肌
+## 枕下肌
 id: splenius-capitis
 
-## 提肩胛肌
+## 肩胛提肌
 id: levator-scapulae
 
 # 肩膀
